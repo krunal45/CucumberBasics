@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="1" tests="1" time="0">
+    <testcase classname="Learning tag feature" name="creating new Deal from home page" time="0">
+        <skipped>
+            <![CDATA[Given user is in home Page and wants to create new deal.....................undefined
+]]>
+        </skipped>
+    </testcase>
+</testsuite>

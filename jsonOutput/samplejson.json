@@ -1,0 +1,31 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "line": 31,
+        "name": "creating new Deal from home page",
+        "description": "",
+        "id": "learning-tag-feature;creating-new-deal-from-home-page",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "undefined"
+            },
+            "line": 32,
+            "name": "user is in home Page and wants to create new deal",
+            "match": {},
+            "keyword": "Given "
+          }
+        ]
+      }
+    ],
+    "name": "Learning tag feature",
+    "description": "",
+    "id": "learning-tag-feature",
+    "keyword": "Feature",
+    "uri": "C:/Users/krunal/git/BCE-Automation/CucumberBasics/src/main/java/Features/TaggingExample01.feature"
+  }
+]
